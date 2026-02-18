@@ -5,10 +5,11 @@ import DashboardLayout from './layouts/DashboardLayout';
 import { DashboardHome, Practice, Assessments, Resources, Profile } from './pages/Dashboard';
 import TestChecklist from './pages/TestChecklist';
 import ShipLocked from './pages/ShipLocked';
+import ProofPage from './pages/ProofPage';
 
 function App() {
     return (
-        <BrowserRouter basename="/job2-s8/">
+        <BrowserRouter basename="/job2-final/">
             <Routes>
                 <Route path="/" element={<LandingPage />} />
 
@@ -22,6 +23,7 @@ function App() {
 
                 <Route path="/prp/07-test" element={<TestChecklist />} />
                 <Route path="/prp/08-ship" element={<ShipLocked />} />
+                <Route path="/prp/proof" element={<ProofPage />} />
 
                 <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>

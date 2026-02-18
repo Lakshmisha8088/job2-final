@@ -1,6 +1,6 @@
 import React from 'react';
 import { Outlet, NavLink, useLocation } from 'react-router-dom';
-import { LayoutDashboard, Code, FileCheck, BookOpen, User, ShieldCheck } from 'lucide-react';
+import { LayoutDashboard, Code, FileCheck, BookOpen, User, ShieldCheck, Rocket } from 'lucide-react';
 
 const DashboardLayout = () => {
     return (
@@ -18,8 +18,9 @@ const DashboardLayout = () => {
                     <NavItem to="/dashboard/resources" icon={<BookOpen size={20} />} label="Resources" />
                     <NavItem to="/dashboard/profile" icon={<User size={20} />} label="Profile" />
 
-                    <div className="pt-4 mt-4 border-t border-slate-100">
+                    <div className="pt-4 mt-4 border-t border-slate-100 space-y-1">
                         <NavItem to="/prp/07-test" icon={<ShieldCheck size={20} />} label="Verification" />
+                        <NavItem to="/prp/proof" icon={<Rocket size={20} />} label="Proof of Work" />
                     </div>
                 </nav>
 

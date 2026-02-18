@@ -81,7 +81,7 @@ const ShipLocked = () => {
                     </div>
 
                     <button
-                        onClick={() => window.location.href = 'https://github.com/Lakshmisha8088/job2-s7/deployments'}
+                        onClick={() => navigate('/prp/proof')}
                         className="w-full py-4 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-xl font-bold hover:shadow-lg hover:scale-[1.02] transition-all flex items-center justify-center gap-2"
                     >
                         <Rocket size={20} /> Initiate Launch Sequence
